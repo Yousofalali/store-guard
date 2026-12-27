@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Store Guard — AI-readiness audits for Arabic e-commerce stores</title>
+<meta name="description" content="Store Guard audits Salla/Zid-first Arabic e-commerce stores for AI answer-engine readiness: 0–100 score across 10 weighted categories, Arabic RTL report, and a verifiable sha256 receipt. Open source, MIT.">
+<meta name="theme-color" content="#07110d">
+<meta property="og:title" content="Store Guard — AI-readiness audits for Arabic e-commerce">
+<meta property="og:description" content="Crawl a store, grade it 0–100 across 10 categories, get an Arabic RTL report with prioritised fixes and a receipt anyone can verify.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yousofalali.github.io/store-guard/">
+<link rel="canonical" href="https://yousofalali.github.io/store-guard/">
+<style>
+  :root{--bg:#07110d;--panel:#0c1a15;--panel2:#10241c;--line:#1e3a2e;--text:#e9f5ef;--muted:#93a89d;--accent:#22e08a;--accent2:#f5d67b;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;--sans:"Segoe UI",Tahoma,Arial,"Noto Sans Arabic",sans-serif}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:radial-gradient(1100px 600px at 80% -10%,#123a29 0%,transparent 60%),var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{padding:22px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(7,17,13,.88);backdrop-filter:blur(10px);z-index:5}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em;font-size:17px;color:var(--text)}
+  .mark{width:28px;height:28px;border-radius:7px;background:linear-gradient(135deg,var(--accent),#0ea5e9);display:grid;place-items:center;color:#04140d;font-weight:900;font-size:15px}
+  nav{display:flex;gap:18px;font-size:14px;flex-wrap:wrap}
+  nav a{color:var(--muted)}
+  nav a:hover{color:var(--text);text-decoration:none}
+  .hero{padding:76px 0 48px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border:1px solid var(--line);background:var(--panel);padding:6px 12px;border-radius:999px}
+  h1{font-size:clamp(2.2rem,5.2vw,4rem);line-height:1.06;margin:20px 0 8px;letter-spacing:-.02em;max-width:900px}
+  h1 .ar{color:var(--accent);font-weight:700}
+  .lede{font-size:clamp(1.05rem,2vw,1.28rem);color:#cfe2d7;max-width:760px;margin:14px 0 26px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:9px;font-weight:650;font-size:15px;border:1px solid var(--line);color:var(--text);background:var(--panel)}
+  .btn:hover{text-decoration:none;border-color:var(--accent);transform:translateY(-1px)}
+  .btn.primary{background:var(--accent);color:#04140d;border-color:var(--accent)}
+  .btn.primary:hover{background:#4af0a8}
+  .pillrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .pill{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 10px;background:rgba(16,36,28,.6)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:38px 0 8px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .stat b{display:block;font-size:24px;color:var(--accent);font-family:var(--mono);letter-spacing:-.02em}
+  .stat span{font-size:12.5px;color:var(--muted)}
+  section{padding:54px 0;border-top:1px solid var(--line)}
+  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+  h2{font-size:clamp(1.6rem,3.2vw,2.3rem);line-height:1.15;margin:0 0 14px;letter-spacing:-.015em}
+  h3{font-size:1.08rem;margin:0 0 6px}
+  p{color:#c6d8ce}
+  .muted{color:var(--muted)}
+  .grid{display:grid;gap:14px}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .card p{font-size:14.5px;margin:6px 0 0}
+  .cat{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+  .cat:last-child{border-bottom:0}
+  .cat code{font-family:var(--mono);font-size:13px;color:var(--accent)}
+  .cat .w{font-family:var(--mono);color:var(--accent2);font-size:13px}
+  .cat small{display:block;color:var(--muted);font-size:12.5px}
+  pre{background:#050d0a;border:1px solid var(--line);border-radius:11px;padding:16px 18px;overflow-x:auto;font-family:var(--mono);font-size:13px;line-height:1.6;color:#d7f5e7}
+  pre .c{color:#7e968a}
+  .repo{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start}
+  .demo{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .demo + .demo{margin-top:10px}
+  .demo b{font-size:17px}
+  .score{font-family:var(--mono);font-size:20px;font-weight:700;color:#ff8f8f}
+  .score.good{color:var(--accent)}
+  .ar-block{direction:rtl;text-align:right;font-family:"Noto Sans Arabic","Segoe UI",Tahoma,sans-serif}
+  .ar-block h2{letter-spacing:0}
+  .ar-block ul{padding-right:20px;padding-left:0;color:#c6d8ce}
+  .ar-block li{margin:8px 0}
+  ul.checks{list-style:none;padding:0;margin:14px 0 0}
+  ul.checks li{padding-left:26px;position:relative;margin:10px 0;color:#c6d8ce}
+  ul.checks li::before{content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:700}
+  ul.checks li.warn::before{content:"!";color:var(--accent2)}
+  footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:flex-start}
+  footer a{color:#c6d8ce}
+  .foot-links{display:flex;flex-wrap:wrap;gap:8px 18px}
+  @media (max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}.repo{grid-template-columns:1fr}.g2{grid-template-columns:1fr}nav{display:none}.hero{padding:48px 0 32px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./"><span class="mark">SG</span> Store Guard <span class="muted" style="font-weight:500">· درع المتجر</span></a>
+    <nav>
+      <a href="#checks">What it checks</a>
+      <a href="#demo">Demo reports</a>
+      <a href="#start">Quick start</a>
+      <a href="#honesty">Limits</a>
+      <a href="https://github.com/Yousofalali/store-guard">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <span class="eyebrow">Open source · MIT · v0.3.0</span>
+    <h1>Is your Arabic store readable by AI? <span class="ar">درع المتجر</span></h1>
+    <p class="lede">Store Guard crawls a Salla/Zid-first storefront, grades its AI answer-engine readiness <strong>0–100 across 10 weighted categories</strong>, and hands you an Arabic RTL report with prioritised fixes — plus a sha256 receipt anyone can verify.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/Yousofalali/store-guard/releases/tag/v0.3.0">Download v0.3.0</a>
+      <a class="btn" href="https://github.com/Yousofalali/store-guard">View source</a>
+      <a class="btn" href="demo/badstore-report.html">Open a demo report ↗</a>
+    </div>
+    <div class="pillrow">
+      <span class="pill">Python 3.10+</span><span class="pill">68/68 tests passing</span><span class="pill">zero telemetry</span><span class="pill">receipt-verifiable</span><span class="pill">Salla / Zid aware</span>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>10</b><span>weighted audit categories</span></div>
+      <div class="stat"><b>68</b><span>adversarial checks passing</span></div>
+      <div class="stat"><b>0–100</b><span>score with letter grade أ–د</span></div>
+      <div class="stat"><b>sha256</b><span>receipt a third party can recompute</span></div>
+    </div>
+  </div>
+
+  <section id="checks">
+    <div class="wrap">
+      <p class="kicker">What it checks</p>
+      <h2>Ten categories. Evidence on every line.</h2>
+      <div class="repo">
+        <div class="card">
+          <div class="cat"><div><code>ai_access</code><small>Answer-engine crawlers allowed in robots.txt</small></div><div class="w">15</div></div>
+          <div class="cat"><div><code>product_schema</code><small>Product JSON-LD with offers, price, availability, images</small></div><div class="w">15</div></div>
+          <div class="cat"><div><code>llms_txt</code><small>A real /llms.txt (excluded when platform-managed)</small></div><div class="w">10</div></div>
+          <div class="cat"><div><code>org_schema</code><small>Organization / Store schema with a real identity</small></div><div class="w">10</div></div>
+          <div class="cat"><div><code>meta_social</code><small>Titles, descriptions, canonical and Open Graph</small></div><div class="w">10</div></div>
+          <div class="cat"><div><code>arabic_quality</code><small>Predominantly Arabic content with correct lang/dir</small></div><div class="w">10</div></div>
+          <div class="cat"><div><code>policy_trust</code><small>Shipping, returns, privacy and contact pages exist</small></div><div class="w">10</div></div>
+          <div class="cat"><div><code>performance</code><small>Page-weight hygiene (static heuristic, not lab CWV)</small></div><div class="w">10</div></div>
+          <div class="cat"><div><code>navigation</code><small>Crawlable links and a reachable product path</small></div><div class="w">5</div></div>
+          <div class="cat"><div><code>agent_ready</code><small>Feeds, MCP descriptors, checkout paths</small></div><div class="w">5</div></div>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:14px">
+            <h3>Why a receipt?</h3>
+            <p>A score is only useful if the merchant trusts it. Every report carries a sha256 receipt binding the category scores, evidence, timestamp, target and fetched body hashes. Change one score, one evidence line or one byte of fetched HTML and verification fails. <code style="font-family:var(--mono);font-size:13px">storeguard verify report.json --html report.html</code> checks it in one command.</p>
+          </div>
+          <div class="card">
+            <h3>Honest by construction</h3>
+            <ul class="checks">
+              <li>Answer-engine access is scored; training-only crawlers are reported as non-scoring.</li>
+              <li>Platform-managed categories are excluded from the denominator and weights renormalise to /100.</li>
+              <li>Every scored factor carries an evidence line; unscored lines are labelled.</li>
+              <li>Live mode honours <code>robots.txt</code>, waits between requests, refuses private targets and re-validates redirects.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="demo">
+    <div class="wrap">
+      <p class="kicker">See it</p>
+      <h2>Two real reports, generated from the bundled fixtures.</h2>
+      <p class="muted" style="margin-top:-4px">Both are self-contained Arabic RTL HTML reports. Their receipts were re-verified on release (27 Dec 2026).</p>
+      <div style="margin-top:20px">
+        <div class="demo">
+          <div><b>badstore</b><div class="muted">The "before" store — missing schema, blocked AI crawlers, thin trust pages.</div></div>
+          <div style="display:flex;align-items:center;gap:16px"><span class="score">15/100 · د</span><a class="btn" href="demo/badstore-report.html">Open report ↗</a></div>
+        </div>
+        <div class="demo">
+          <div><b>goodstore</b><div class="muted">The reference store — complete schema, llms.txt, policies, clean metadata.</div></div>
+          <div style="display:flex;align-items:center;gap:16px"><span class="score good">100/100 · أ</span><a class="btn" href="demo/goodstore-report.html">Open report ↗</a></div>
+        </div>
+      </div>
+      <p class="muted" style="font-size:13px;margin-top:14px">Demo fixture reports: <code style="font-family:var(--mono)">badstore</code> receipt <code style="font-family:var(--mono)">sha256:d21b2675d75a8eeb…</code> · <code style="font-family:var(--mono)">goodstore</code> receipt <code style="font-family:var(--mono)">sha256:9e84c762312748e1…</code></p>
+    </div>
+  </section>
+
+  <section id="start">
+    <div class="wrap">
+      <p class="kicker">Quick start</p>
+      <h2>Run it locally in under a minute.</h2>
+      <div class="repo">
+        <div>
+<pre><span class="c"># 1. install (Python 3.10+)</span>
+git clone https://github.com/Yousofalali/store-guard.git
+cd store-guard/storeguard
+pip install -r requirements.txt
+
+<span class="c"># 2. prove the engine (68 checks)</span>
+python tests.py
+
+<span class="c"># 3. audit the bundled demo store, offline</span>
+python -m storeguard audit fixtures/badstore --offline \
+  --out out/report.html --json out/report.json \
+  --label "متجر تجريبي"
+
+<span class="c"># 4. verify the receipt yourself</span>
+python -m storeguard verify out/report.json --html out/report.html
+
+<span class="c"># live audit, against a store you are engaged to audit</span>
+python -m storeguard audit https://store.example.com \
+  --out report.html --json report.json</pre>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:14px">
+            <h3>What's in the box</h3>
+            <ul class="checks">
+              <li><strong>engine</strong> — rubric, RFC-9309-style robots parser, SSRF-hardened crawler, 10 checks, receipt, Arabic RTL report, CLI</li>
+              <li><strong>fulfilment factory</strong> — one command → bilingual HTML + print-ready PDF with non-scoring Agent Access probes</li>
+              <li><strong>fixtures</strong> — badstore, goodstore, robots edge cases, XSS, ProductGroup/AggregateOffer, cp1256, Salla sitemap + reCAPTCHA regressions</li>
+              <li><strong>secret-scan gate</strong> — stdlib leak scanner + optional git pre-push hook</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Who it is for</h3>
+            <p>Arabic e-commerce operators and agencies on Salla/Zid who want a concrete, evidence-backed answer to "can AI answer engines actually read my store?" — and a deliverable they can send to a merchant.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ar-block" lang="ar" dir="rtl">
+    <div class="wrap">
+      <p class="kicker" style="color:var(--accent)">بالعربية</p>
+      <h2>درع المتجر — تدقيق جاهزية متجرك لمحركات الإجابة بالذكاء الاصطناعي</h2>
+      <p>درع المتجر يزحف إلى متجرك (سلة/زد أولاً)، يمنحه درجة من 100 عبر 10 فئات موزونة، ويخرج تقريراً عربياً جاهزاً للتسليم مع إصلاحات مرتبة حسب الأولوية — وإيصال sha256 يمكن لأي طرف التحقق منه دون الوصول إلى حساباتك.</p>
+      <ul>
+        <li><strong>ما الذي يُقاس؟</strong> وصول محركات الإجابة، بيانات المنتج المنظمة، ملف llms.txt، هوية المتجر، العناوين والوصف، جودة العربية، صفحات السياسات، وزن الصفحة، التنقل، وجاهزية الوكلاء.</li>
+        <li><strong>إنصاف المنصات المُدارة:</strong> الفئات التي لا يملكها التاجر (مثل llms.txt في سلة/زد) تُستبعد من المقام وتُعاد أوزان الفئات المتبقية إلى 100.</li>
+        <li><strong>إيصال قابل للتحقق:</strong> أي تعديل على درجة أو دليل أو محتوى الصفحة يجعل التحقق يفشل.</li>
+        <li><strong>خصوصية:</strong> الأداة تعمل محلياً، بلا تتبّع أو إرسال بيانات إلى أي خدمة خارجية؛ والوضع المباشر يحترم robots.txt ويبطئ الطلبات ويرفض الأهداف غير العامة.</li>
+        <li><strong>حدود معروفة:</strong> الأداء مؤشر ثابت لوزن الصفحة وليس قياس Core Web Vitals؛ والنتيجة تدقيق إرشادي وليست استشارة قانونية أو مالية.</li>
+      </ul>
+      <p style="margin-top:14px"><a href="https://github.com/Yousofalali/store-guard">المستودع على GitHub</a> · <a href="https://github.com/Yousofalali/store-guard/releases/tag/v0.3.0">إصدار v0.3.0</a> · للتواصل: <a href="mailto:v@steadywrk.org">v@steadywrk.org</a></p>
+    </div>
+  </section>
+
+  <section id="honesty">
+    <div class="wrap">
+      <p class="kicker">Honest limits</p>
+      <h2>What v0.3 does not claim.</h2>
+      <ul class="checks">
+        <li class="warn"><strong>Performance is page-weight hygiene</strong>, a static heuristic — not a Lighthouse or Core Web Vitals lab run.</li>
+        <li class="warn"><strong>Not an exhaustive crawler.</strong> Sitemap-first discovery plus homepage links, a bounded number of product pages and one category page.</li>
+        <li class="warn"><strong>Platform detection is marker-based.</strong> A white-labelled storefront that hides Salla/Zid markers is treated as self-hosted.</li>
+        <li class="warn"><strong>Arabic quality is a character-ratio heuristic.</strong> It flags predominantly non-Arabic pages; it does not judge copy.</li>
+        <li class="warn"><strong>Bot rosters drift.</strong> Answer-engine tiers reflect the crawler landscape at release and live in <code>robots.py</code>/<code>rubric.py</code> for easy updates.</li>
+      </ul>
+      <p class="muted" style="font-size:13.5px;margin-top:18px">Scores are an audit heuristic, not legal, compliance or financial advice. Store Guard is an independent tool and is not affiliated with, sponsored by or endorsed by Salla or Zid.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div style="max-width:520px">
+      <div class="brand" style="margin-bottom:8px"><span class="mark">SG</span> Store Guard · درع المتجر</div>
+      <div>Built at SteadyWrk Labs, Aqaba. Open source under the <a href="https://github.com/Yousofalali/store-guard/blob/main/LICENSE">MIT License</a>.</div>
+    </div>
+    <div class="foot-links">
+      <a href="https://github.com/Yousofalali/store-guard">GitHub</a>
+      <a href="https://github.com/Yousofalali/store-guard/releases/tag/v0.3.0">Release v0.3.0</a>
+      <a href="demo/badstore-report.html">Demo report</a>
+      <a href="https://github.com/Yousofalali/network-registry">Network Registry</a>
+      <a href="https://steadywrk.app">SteadyWrk</a>
+      <a href="mailto:v@steadywrk.org">v@steadywrk.org</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

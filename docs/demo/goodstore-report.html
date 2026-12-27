@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تقرير درع المتجر — متجر مرجعي</title><style>
+:root{--ink:#14202b;--paper:#f7f5f0;--card:#ffffff;--good:#1a7f5c;--bad:#b3452f;--warn:#b07d2a;--accent:#0e4d64;--line:#e3ded4;--muted:#6b7883}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,'Noto Kufi Arabic','Noto Sans Arabic',sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;padding:32px 20px}
+.wrap{max-width:860px;margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:3px solid var(--accent);padding-bottom:18px;margin-bottom:26px;gap:12px}
+.brand{font-size:26px;font-weight:800;color:var(--accent)}
+.brand small{display:block;font-size:12px;font-weight:400;color:#5c6b76;letter-spacing:.14em}
+.meta{text-align:left;font-size:12px;color:#5c6b76;direction:ltr;unicode-bidi:plaintext}
+.score-hero{display:flex;gap:20px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:26px}
+.gauge{width:110px;height:110px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;flex:0 0 auto}
+.gauge b{font-size:30px}.gauge span{font-size:11px;opacity:.9}
+.hero-text h1{font-size:20px;margin-bottom:6px}
+.hero-text p{font-size:14px;color:#42525e}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:26px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.cat.excluded{opacity:.85;border-style:dashed}
+.cat h3{font-size:14px;display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px}
+.cat h3 span:first-child{unicode-bidi:plaintext}
+.pill{font-size:11px;padding:2px 10px;border-radius:99px;color:#fff;direction:ltr;unicode-bidi:plaintext;white-space:nowrap}
+.pill.plat{background:#5c6b76}
+.bar{height:6px;background:#eee7da;border-radius:99px;overflow:hidden;margin-bottom:10px}
+.bar i{display:block;height:100%}
+.ev{font-size:12.5px;color:#3d4c58}
+.ev li{list-style:none;padding-inline-start:20px;position:relative;margin-bottom:3px;unicode-bidi:plaintext}
+.ev li::before{position:absolute;inset-inline-start:0}
+.ev li.ok::before{content:"✓";color:var(--good);font-weight:700}
+.ev li.no::before{content:"✗";color:var(--bad);font-weight:700}
+.ev li.info::before{content:"ⓘ";color:var(--muted);font-weight:700}
+.ev li .tag{font-size:10.5px;color:var(--muted);margin-inline-start:6px;white-space:nowrap}
+.fixes{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:26px}
+.fixes h2{font-size:17px;color:var(--accent);margin-bottom:14px}
+.fix{border-inline-start:3px solid var(--warn);padding:10px 14px;margin-bottom:12px;background:#fbfaf7;border-radius:0 8px 8px 0}
+.fix b{font-size:13.5px;display:block;margin-bottom:6px;unicode-bidi:plaintext}
+.fix .cat-tag{font-size:11px;color:#7a6a45;display:block;margin-bottom:4px}
+pre{direction:ltr;text-align:left;unicode-bidi:plaintext;background:#132630;color:#d9e6ec;font-size:11px;padding:12px;border-radius:8px;overflow-x:auto;line-height:1.55;font-family:ui-monospace,Consolas,monospace;white-space:pre-wrap}
+footer{border-top:1px solid var(--line);padding-top:14px;font-size:11px;color:#6b7883}
+.receipt{direction:ltr;text-align:left;unicode-bidi:plaintext;font-family:ui-monospace,Consolas,monospace;font-size:10px;color:#8b969f;word-break:break-all;margin-top:6px}
+.note{font-size:12px;background:#eef4f6;border-radius:8px;padding:10px 14px;margin-bottom:26px;color:#2c4a58}
+@media print{body{padding:0;background:#fff}.cat,.score-hero,.fixes{break-inside:avoid}}
+</style></head>
+<body><div class="wrap">
+<header>
+  <div class="brand">درع المتجر<small>STORE GUARD</small></div>
+  <div class="meta"><bdi>fixture://goodstore</bdi><br>2026-12-27T05:11Z</div>
+</header>
+<div class="score-hero">
+  <div class="gauge" style="background:#1a7f5c">
+    <b>100</b><span>من 100 · التقدير أ</span>
+  </div>
+  <div class="hero-text">
+    <h1>جاهزية المتجر للذكاء الاصطناعي: 100/100</h1>
+    <p>متجرك جاهز لعصر التسوق بالذكاء الاصطناعي — حافظ على الصدارة.</p>
+  </div>
+</div>
+<div class="note">هذا الفحص يقيس قابلية متجرك للقراءة والفهم من قبل محركات ووكلاء الذكاء الاصطناعي (ChatGPT، Claude، Perplexity، Google AI) عبر 10 محاور. كل نتيجة أدناه قابلة للتحقق — لا اجتهادات.</div>
+<div class="grid"><div class="cat"><h3><span>وصول برامج زحف الذكاء الاصطناعي</span><span class="pill" style="background:#1a7f5c">3/3</span></h3><div class="bar"><i style="width:100%;background:#1a7f5c"></i></div><ul class="ev"><li class="ok"><bdi>محرّكات إجابات مسموحة: GPTBot, OAI-SearchBot, ClaudeBot, Claude-User, Claude-SearchBot, PerplexityBot, Perplexity-User</bdi></li><li class="info"><bdi>منصات تدريب النماذج (حجبها اختيار تحريري مشروع ولا يخفي متجرك عن الإجابات): محجوبة — · مسموحة Google-Extended, CCBot, Bytespider, meta-externalagent</bdi><span class="tag">— لا يؤثر على الدرجة</span></li><li class="ok"><bdi>إعلان Sitemap داخل robots.txt</bdi></li><li class="info"><bdi>ملف sitemap.xml صالح ويحوي 5 روابط</bdi><span class="tag">— لا يؤثر على الدرجة</span></li><li class="info"><bdi>بعض المسارات محجوبة لعموم الزحف (سلة/دفع مثلاً) — لا يؤثر على وصول المحتوى</bdi><span class="tag">— لا يؤثر على الدرجة</span></li></ul></div><div class="cat"><h3><span>البيانات المنظّمة للمنتجات</span><span class="pill" style="background:#1a7f5c">3/3</span></h3><div class="bar"><i style="width:100%;background:#1a7f5c"></i></div><ul class="ev"><li class="ok"><bdi>JSON-LD Product موجود — 8 حقول من 8</bdi></li><li class="ok"><bdi>معرّف عالمي للمنتج (GTIN/MPN)</bdi></li></ul></div><div class="cat"><h3><span>ملف llms.txt</span><span class="pill" style="background:#1a7f5c">3/3</span></h3><div class="bar"><i style="width:100%;background:#1a7f5c"></i></div><ul class="ev"><li class="ok"><bdi>llms.txt موجود (10 روابط)</bdi></li><li class="ok"><bdi>عنوان رئيسي (#) في أول الملف</bdi></li><li class="ok"><bdi>سطر وصف (blockquote) بعد العنوان</bdi></li><li class="ok"><bdi>روابط كافية للتصنيفات والسياسات</bdi></li></ul></div><div class="cat"><h3><span>هوية المتجر المنظّمة</span><span class="pill" style="background:#1a7f5c">3/3</span></h3><div class="bar"><i style="width:100%;background:#1a7f5c"></i></div><ul class="ev"><li class="ok"><bdi>هوية المتجر موجودة (4 من 4 عناصر)</bdi></li><li class="ok"><bdi>WebSite schema موجود</bdi></li></ul></div><div class="cat"><h3><span>وسوم الميتا والمشاركة</span><span class="pill" style="background:#1a7f5c">3/3</span></h3><div class="bar"><i style="width:100%;background:#1a7f5c"></i></div><ul class="ev"><li class="ok"><bdi>عنوان الصفحة (39 حرفاً)</bdi></li><li class="ok"><bdi>وصف الميتا (117 حرفاً)</bdi></li><li class="ok"><bdi>رابط canonical</bdi></li><li class="ok"><bdi>وسوم Open Graph كاملة</bdi></li><li class="ok"><bdi>بطاقة تويتر/X (twitter:card) موجودة</bdi></li></ul></div><div class="cat"><h3><span>جودة المحتوى العربي</span><span class="pill" style="background:#1a7f5c">3/3</span></h3><div class="bar"><i style="width:100%;background:#1a7f5c"></i></div><ul class="ev"><li class="ok"><bdi>lang=&quot;ar&quot;</bdi></li><li class="ok"><bdi>dir=&quot;rtl&quot;</bdi></li><li class="ok"><bdi>نسبة المحتوى العربي: 96%</bdi></li><li class="ok"><bdi>عنوان H1 موجود</bdi></li><li class="ok"><bdi>نصوص بديلة للصور: 100%</bdi></li><li class="info"><bdi>hreflang للنسخ اللغوية موجود</bdi><span class="tag">— لا يؤثر على الدرجة</span></li></ul></div><div class="cat"><h3><span>صفحات الثقة والسياسات</span><span class="pill" style="background:#1a7f5c">3/3</span></h3><div class="bar"><i style="width:100%;background:#1a7f5c"></i></div><ul class="ev"><li class="ok"><bdi>روابط سياسات ظاهرة (4 من 4): سياسة الاسترجاع, سياسة الشحن, صفحة التواصل, الأسئلة الشائعة</bdi></li><li class="ok"><bdi>FAQPage schema موجود</bdi></li><li class="ok"><bdi>MerchantReturnPolicy موجودة</bdi></li></ul></div><div class="cat"><h3><span>الأداء وسرعة الصفحة</span><span class="pill" style="background:#1a7f5c">3/3</span></h3><div class="bar"><i style="width:100%;background:#1a7f5c"></i></div><ul class="ev"><li class="ok"><bdi>حجم HTML: 4KB</bdi></li><li class="ok"><bdi>تحميل كسول للصور: 4/4</bdi></li><li class="ok"><bdi>صيغ حديثة (WebP/AVIF): 4/4</bdi></li><li class="ok"><bdi>سكربتات حاجبة في head: 0</bdi></li><li class="info"><bdi>CSS مضمّن: 0KB</bdi><span class="tag">— لا يؤثر على الدرجة</span></li></ul></div><div class="cat"><h3><span>بنية التنقّل المنظّمة</span><span class="pill" style="background:#1a7f5c">3/3</span></h3><div class="bar"><i style="width:100%;background:#1a7f5c"></i></div><ul class="ev"><li class="ok"><bdi>BreadcrumbList موجود</bdi></li><li class="ok"><bdi>ItemList للتصنيفات</bdi></li><li class="ok"><bdi>روابط تنقّل نظيفة: 90%</bdi></li></ul></div><div class="cat"><h3><span>جاهزية الشراء عبر الوكلاء</span><span class="pill" style="background:#1a7f5c">3/3</span></h3><div class="bar"><i style="width:100%;background:#1a7f5c"></i></div><ul class="ev"><li class="ok"><bdi>سعر وعملة مقروءان آلياً</bdi></li><li class="ok"><bdi>حالة التوفر معلنة</bdi></li><li class="ok"><bdi>قناة تواصل مباشرة (واتساب/هاتف)</bdi></li><li class="ok"><bdi>وسائل الدفع ظاهرة</bdi></li></ul></div></div>
+<div class="fixes"><h2>خطة الإصلاح بالأولوية (0 إجراءات)</h2><p>لا إصلاحات مطلوبة — متجرك في القمة.</p></div>
+<footer>
+  تقرير فحص مُوثّق — كل نتيجة أعلاه مربوطة بدليل قابل للتحقق، ورمز التوثيق أدناه يثبت سلامة التقرير (اطّلع على طريقة إعادة الاحتساب في README).
+  <div class="receipt">RECEIPT sha256:9e84c762312748e194a6d5ab799b6698a9e4aaf83a3519673a41e80f5473bd09<br>GENERATED_AT 2026-12-27T05:11Z<br>TARGET fixture://goodstore<br><div>home_html = sha256:496bdc0a454dcac2d8a266366383546dd6b75a4f9ea981d414f6f536e7670f97</div><div>llms_txt = sha256:8c7f7673ea68ee42ca97f25d3e86d6a7f67afdff5c1dce71ac7b6ab3980f010b</div><div>product_html = sha256:510e61170fb2744a3a047e9d93786907e8f9f97a52bbebd01d02d87e021ecff7</div><div>robots_txt = sha256:1e7b551f3024cb9f44c6d6b6c52ec161be03bd2eca9ec42f82c5e8c3eb954868</div><div>sitemap_xml = sha256:b6e10205b56cdc70470c7548427217f6405675725e49f09aeeb5e34f364b26ec</div></div>
+</footer>
+</div></body></html>

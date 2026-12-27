@@ -1,0 +1,19 @@
+# متجر ريحان | Rayhan Store
+
+> متجر سعودي متخصص في العطور الشرقية الأصلية: العود، المسك، ودهن العود — بشحن سريع لكل السعودية وإرجاع مجاني خلال 14 يوماً.
+
+## التصنيفات الرئيسية
+- [العود الطبيعي](https://rayhan.example.com/oud)
+- [المسك](https://rayhan.example.com/musk)
+- [دهن العود](https://rayhan.example.com/dehn)
+- [الأكثر مبيعاً](https://rayhan.example.com/bestsellers)
+
+## معلومات المتجر
+- [سياسة الشحن والتوصيل](https://rayhan.example.com/policy/shipping)
+- [سياسة الاسترجاع](https://rayhan.example.com/policy/returns)
+- [الأسئلة الشائعة](https://rayhan.example.com/faq)
+- [تواصل معنا](https://rayhan.example.com/contact)
+
+## English
+- [About Rayhan Store](https://rayhan.example.com/en/about)
+- [Shipping & Returns](https://rayhan.example.com/en/policies)

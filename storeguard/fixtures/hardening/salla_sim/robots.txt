@@ -1,0 +1,7 @@
+# Managed by the Salla platform — merchants cannot edit this file directly.
+User-agent: *
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+
+Sitemap: https://asayel.sa/sitemap.xml

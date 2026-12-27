@@ -1,0 +1,11 @@
+#!/bin/sh
+# Secret-scan gate: refuses a push whose new commits add a secret (scripts/leak_scan.py).
+# Enable once per clone:  git config core.hooksPath .githooks
+root=$(git rev-parse --show-toplevel) || exit 1
+for py in python3 python py; do
+  if command -v "$py" >/dev/null 2>&1; then
+    exec "$py" "$root/scripts/leak_scan.py" --pre-push --root "$root"
+  fi
+done
+echo "leak-scan: no Python interpreter found, push refused." >&2
+exit 1

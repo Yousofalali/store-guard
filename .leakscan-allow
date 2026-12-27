@@ -1,0 +1,1 @@
+# Path globs the secret-scan gate skips (one per line). Add only reviewed false positives.

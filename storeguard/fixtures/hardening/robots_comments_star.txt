@@ -1,0 +1,11 @@
+# Global crawl policy for the store  (this whole line is a comment)
+User-agent: *
+Allow: /              # allow everything by default
+Disallow: /cart       # ...except the cart
+
+User-agent: GPTBot    # OpenAI answer + training crawler
+Disallow: /*          # block the whole site via star (equivalent to Disallow: /)
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /
