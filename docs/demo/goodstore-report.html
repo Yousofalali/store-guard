@@ -18,7 +18,8 @@ header{display:flex;justify-content:space-between;align-items:flex-start;border-
 .gauge b{font-size:30px}.gauge span{font-size:11px;opacity:.9}
 .hero-text h1{font-size:20px;margin-bottom:6px}
 .hero-text p{font-size:14px;color:#42525e}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:26px}
+.grid>*{min-width:0}
 .cat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .cat.excluded{opacity:.85;border-style:dashed}
 .cat h3{font-size:14px;display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px}
@@ -43,6 +44,7 @@ pre{direction:ltr;text-align:left;unicode-bidi:plaintext;background:#132630;colo
 footer{border-top:1px solid var(--line);padding-top:14px;font-size:11px;color:#6b7883}
 .receipt{direction:ltr;text-align:left;unicode-bidi:plaintext;font-family:ui-monospace,Consolas,monospace;font-size:10px;color:#8b969f;word-break:break-all;margin-top:6px}
 .note{font-size:12px;background:#eef4f6;border-radius:8px;padding:10px 14px;margin-bottom:26px;color:#2c4a58}
+@media (max-width:640px){.grid{grid-template-columns:1fr}.score-hero{flex-wrap:wrap}}
 @media print{body{padding:0;background:#fff}.cat,.score-hero,.fixes{break-inside:avoid}}
 </style></head>
 <body><div class="wrap">

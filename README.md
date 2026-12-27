@@ -9,7 +9,7 @@
 [![Tests: 68 passing](https://img.shields.io/badge/tests-68%20passing-22c55e.svg)](#tests)
 [![Version: v0.3.0](https://img.shields.io/badge/version-v0.3.0-0ea5e9.svg)](CHANGELOG.md)
 
-[Live project page](https://yousofalali.github.io/store-guard/) · [Demo report (15/100)](docs/demo/badstore-report.html) · [Reference report (100/100)](docs/demo/goodstore-report.html)
+[Live project page](https://yousofalali.github.io/store-guard/) · [Demo report (15/100)](https://yousofalali.github.io/store-guard/demo/badstore-report.html) · [Reference report (100/100)](https://yousofalali.github.io/store-guard/demo/goodstore-report.html) · **[Get a store audit](https://steadywrk.app/store-guard)**
 
 </div>
 
@@ -18,6 +18,8 @@
 Store Guard audits an Arabic e-commerce store (Salla/Zid-first) for how well **AI answer engines** can find, read and trust it. It crawls the store, grades it **0–100 across 10 weighted categories**, and produces a sales-ready **Arabic RTL report** with prioritised fixes — plus a **sha256 attestation receipt** that the merchant (or anyone they forward it to) can independently verify.
 
 Built at **SteadyWrk Labs, Aqaba**. Public release **v0.3.0 (27 December 2026)**. Not affiliated with, or endorsed by, Salla or Zid.
+
+> **Want it done for you?** SteadyWrk runs a [free storefront check and a paid Store Guard audit](https://steadywrk.app/store-guard) on Salla/Zid stores. The engine here stays open source (MIT) and self-hostable; the hosted audit is optional.
 
 > **Status:** This is the v0.3 engine and audit-fulfilment factory, published after an internal adversarial review. It is a static-page heuristic, not a Lighthouse/Core Web Vitals replacement. Read [Known limits](#known-limits-v03) before selling a score.
 
@@ -43,6 +45,8 @@ On a managed platform (Salla/Zid), categories the merchant cannot change (curren
 ## Quick start
 
 The engine lives in [`storeguard/`](storeguard/). Its full reference is [`storeguard/README.md`](storeguard/README.md).
+
+Prefer not to run Python? Start with the [free storefront check](https://steadywrk.app/store-guard) and ask for the full audit from there.
 
 ```bash
 cd storeguard
@@ -176,5 +180,6 @@ Salla and Zid are trademarks of their respective owners. Store Guard is an indep
 
 ## Links
 
+- [Store Guard audit (hosted by SteadyWrk)](https://steadywrk.app/store-guard) — free storefront check, paid full audit
 - [SteadyWrk](https://steadywrk.app)
 - [Changelog](CHANGELOG.md) · [Engine reference](storeguard/README.md)
