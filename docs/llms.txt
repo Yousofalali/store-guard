@@ -1,0 +1,42 @@
+# Store Guard · درع المتجر
+
+> Open-source AI-readiness audit engine for Arabic e-commerce stores. Store Guard crawls a store, grades it 0–100 across 10 weighted categories, writes an Arabic RTL report with prioritised fixes, and emits a verifiable SHA-256 receipt. MIT, Python 3.10+, v0.3.0. Built at SteadyWrk Labs, Aqaba, Jordan.
+
+Store Guard is aimed at Salla/Zid-first Arabic e-commerce. The audit checks whether answer-engine crawlers are allowed, whether titles/descriptions/canonical/Open Graph are present, whether Product/Offer structured data is usable, and seven more weighted categories. Every score carries a receipt anyone can recompute.
+
+## Pages
+
+- [Project page](https://yousofalali.github.io/store-guard/): what it checks, a quick start, the receipt and its limits.
+- [Demo report — badstore (15/100)](https://yousofalali.github.io/store-guard/demo/badstore-report.html) — Arabic RTL report generated from the offline fixture.
+- [Demo report — goodstore (100/100)](https://yousofalali.github.io/store-guard/demo/goodstore-report.html) — Arabic RTL report generated from the reference fixture.
+- [Repository](https://github.com/Yousofalali/store-guard) · [Release v0.3.0](https://github.com/Yousofalali/store-guard/releases/tag/v0.3.0) (6 assets, published 2026-12-27T05:12:56Z) · [LICENSE (MIT)](https://github.com/Yousofalali/store-guard/blob/main/LICENSE).
+
+## Quick start (from the README)
+
+```bash
+pip install -r requirements.txt      # Python 3.10+; beautifulsoup4, httpx, httpcore; lxml optional
+python -m storeguard audit fixtures/badstore --offline
+python -m storeguard audit fixtures/goodstore --offline
+python -m storeguard audit https://store.example.com
+python -m storeguard verify report.json --html report.html
+```
+
+- Only audit stores you are engaged to audit. Live mode identifies itself with a real contact line in the User-Agent, reads `robots.txt` first, waits between requests, refuses private targets and re-validates redirects; `--consent-override` is only for recorded consent.
+- Tests: `cd storeguard && python tests.py` → 68/68 passed at the v0.3 snapshot (own tests, not an independent audit).
+
+## Known limits (v0.3, as stated in the README)
+
+- Live mode does sitemap-first discovery plus homepage links, a bounded number of product pages and one category page; exhaustive crawls are out of scope.
+- Arabic-content detection is a character-ratio heuristic; it flags predominantly non-Arabic pages and does not assess copy quality.
+- The receipt proves the report's integrity (recomputed SHA-256 equals the claimed one); it does not prove the store is good or that a fix was done.
+
+## Related SteadyWrk surfaces
+
+- [SteadyWrk](https://steadywrk.app/) — field visits, shop-page repairs and consented Jordanian Arabic speech.
+- [SteadyWrk Network Registry](https://yousofalali.github.io/network-registry/) — every public product, release and repository in one index.
+- [SteadyWrk Fusion overview](https://yousofalali.github.io/steadywrk-fusion/) — the estate on one page.
+- [Jordan AI Noise](https://yousofalali.github.io/jordan-ai-noise/) · [Jordan at Night](https://yousofalali.github.io/jordan-at-night/).
+
+## Contact
+
+Issues: <https://github.com/Yousofalali/store-guard/issues> · v@steadywrk.org

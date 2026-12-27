@@ -1,0 +1,5 @@
+# Store Guard — project page and demo reports
+User-agent: *
+Allow: /
+
+Sitemap: https://yousofalali.github.io/store-guard/sitemap.xml
