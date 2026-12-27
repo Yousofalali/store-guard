@@ -33,7 +33,6 @@ python -m storeguard verify report.json --html report.html
 ## Related SteadyWrk surfaces
 
 - [SteadyWrk](https://steadywrk.app/) — field visits, shop-page repairs and consented Jordanian Arabic speech.
-- [SteadyWrk Network Registry](https://yousofalali.github.io/network-registry/) — every public product, release and repository in one index.
 - [SteadyWrk Fusion overview](https://yousofalali.github.io/steadywrk-fusion/) — the estate on one page.
 - [Jordan AI Noise](https://yousofalali.github.io/jordan-ai-noise/) · [Jordan at Night](https://yousofalali.github.io/jordan-at-night/).
 

@@ -176,6 +176,5 @@ Salla and Zid are trademarks of their respective owners. Store Guard is an indep
 
 ## Links
 
-- [SteadyWrk Network Registry](https://github.com/Yousofalali/network-registry) — the verified index of the public estate
 - [SteadyWrk](https://steadywrk.app)
 - [Changelog](CHANGELOG.md) · [Engine reference](storeguard/README.md)
