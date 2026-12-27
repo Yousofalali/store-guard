@@ -9,7 +9,7 @@
 [![Tests: 68 passing](https://img.shields.io/badge/tests-68%20passing-22c55e.svg)](#tests)
 [![Version: v0.3.0](https://img.shields.io/badge/version-v0.3.0-0ea5e9.svg)](CHANGELOG.md)
 
-[Live project page](https://yousofalali.github.io/store-guard/) · [Demo report (15/100)](https://yousofalali.github.io/store-guard/demo/badstore-report.html) · [Reference report (100/100)](https://yousofalali.github.io/store-guard/demo/goodstore-report.html) · **[Get a store audit](https://steadywrk.app/store-guard)**
+[Live project page](https://yousofalali.github.io/store-guard/) · [Demo report (15/100)](https://yousofalali.github.io/store-guard/demo/badstore-report.html) · [Reference report (100/100)](https://yousofalali.github.io/store-guard/demo/goodstore-report.html) · [Paid-audit one-pager, EN/AR](https://yousofalali.github.io/store-guard/paid-audit/) · **[Get a store audit](https://steadywrk.app/store-guard)**
 
 </div>
 
@@ -19,7 +19,7 @@ Store Guard audits an Arabic e-commerce store (Salla/Zid-first) for how well **A
 
 Built at **SteadyWrk Labs, Aqaba**. Public release **v0.3.0 (27 December 2026)**. Not affiliated with, or endorsed by, Salla or Zid.
 
-> **Want it done for you?** SteadyWrk runs a [free storefront check and a paid Store Guard audit](https://steadywrk.app/store-guard) on Salla/Zid stores. The engine here stays open source (MIT) and self-hostable; the hosted audit is optional.
+> **Want it done for you?** SteadyWrk runs a [free storefront check and a $149 one-time Store Guard Audit](https://steadywrk.app/store-guard) on Salla/Zid stores. Online card checkout is currently closed, so orders are arranged by message (contact form, WhatsApp or hello@steadywrk.app). The engine here stays open source (MIT) and self-hostable; the hosted audit is optional. See the [one-pager (English + Arabic)](https://yousofalali.github.io/store-guard/paid-audit/) for what the paid audit includes and what it does not claim.
 
 > **Status:** This is the v0.3 engine and audit-fulfilment factory, published after an internal adversarial review. It is a static-page heuristic, not a Lighthouse/Core Web Vitals replacement. Read [Known limits](#known-limits-v03) before selling a score.
 
@@ -59,7 +59,7 @@ Offline audit against the bundled fixtures:
 
 ```bash
 python -m storeguard audit fixtures/badstore --offline \
-  --out out/badstore-report.html --json out/badstore-report.json --label "متجر تجريبي"
+  --out out/badstore-report.html --json out/badstore-report.json --label "متجر تجريبي"   # demo fixture, not a real client
 
 python -m storeguard audit fixtures/goodstore --offline \
   --out out/goodstore-report.html --json out/goodstore-report.json --label "متجر مرجعي"

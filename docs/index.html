@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Store Guard — AI-readiness audits for Arabic e-commerce stores</title>
-<meta name="description" content="Store Guard audits Salla/Zid-first Arabic e-commerce stores for AI answer-engine readiness: 0–100 score across 10 weighted categories, Arabic RTL report, and a verifiable sha256 receipt. Open source, MIT.">
+<meta name="description" content="Store Guard audits Salla/Zid-first Arabic e-commerce stores for AI answer-engine readiness: 0–100 score across 10 weighted categories, Arabic RTL report with prioritized fixes, and a verifiable sha256 receipt. MIT engine. Free storefront check; $149 one-time paid audit.">
 <meta name="theme-color" content="#07110d">
 <meta property="og:title" content="Store Guard — AI-readiness audits for Arabic e-commerce">
 <meta property="og:description" content="Crawl a store, grade it 0–100 across 10 categories, get an Arabic RTL report with prioritised fixes and a receipt anyone can verify.">
@@ -38,6 +38,32 @@
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "USD"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Store Guard Audit",
+  "serviceType": "AI-readiness and schema-readiness storefront audit for Salla/Zid-first Arabic e-commerce stores",
+  "description": "One-time audit of the public product pages AI shopping assistants read: Product JSON-LD and Offer fields, answer-engine access, store identity and related page hygiene. Delivered as an Arabic RTL report with prioritized fixes, exportable JSON and a sha256 receipt. Ordered by message while online card checkout is closed.",
+  "url": "https://steadywrk.app/store-guard",
+  "provider": {
+    "@type": "Organization",
+    "name": "SteadyWrk",
+    "url": "https://steadywrk.app/"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "Jordan"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "149",
+    "priceCurrency": "USD",
+    "url": "https://steadywrk.app/store-guard",
+    "description": "One-time Store Guard Audit, per store. Price as published on steadywrk.app/store-guard on 2026-12-27."
   }
 }
 </script>
@@ -130,6 +156,7 @@
       <a href="#demo">Demo reports</a>
       <a href="#start">Quick start</a>
       <a href="#honesty">Limits</a>
+      <a href="paid-audit/">Paid audit</a>
       <a href="https://steadywrk.app/store-guard">Get an audit</a>
       <a href="https://github.com/Yousofalali/store-guard">GitHub</a>
     </nav>
@@ -197,19 +224,20 @@
   <section id="demo">
     <div class="wrap">
       <p class="kicker">See it</p>
-      <h2>Two real reports, generated from the bundled fixtures.</h2>
-      <p class="muted" style="margin-top:-4px">Both are self-contained Arabic RTL HTML reports. Their receipts were re-verified on release (27 Dec 2026).</p>
+      <h2>Two demo reports, generated from the bundled fixture stores.</h2>
+      <p class="muted" style="margin-top:-4px">Both are self-contained Arabic RTL HTML reports. <strong style="color:#7a4a00;background:#fff4d6;padding:1px 6px;border-radius:4px">Demo fixtures — not real client stores.</strong> <code>badstore</code> and <code>goodstore</code> are synthetic test storefronts bundled with the engine; neither is a live audit of a merchant. Their receipts were re-verified on release (27 Dec 2026).</p>
       <div style="margin-top:20px">
         <div class="demo">
           <div><b>badstore</b><div class="muted">The "before" store — missing schema, blocked AI crawlers, thin trust pages.</div></div>
-          <div style="display:flex;align-items:center;gap:16px"><span class="score">15/100 · د</span><a class="btn" href="demo/badstore-report.html">Open report ↗</a></div>
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span class="score">15/100 · د</span><a class="btn" href="demo/badstore-report.html">Open report ↗</a><a class="btn" href="demo/badstore-report.pdf">PDF ↓</a></div>
         </div>
         <div class="demo">
           <div><b>goodstore</b><div class="muted">The reference store — complete schema, llms.txt, policies, clean metadata.</div></div>
-          <div style="display:flex;align-items:center;gap:16px"><span class="score good">100/100 · أ</span><a class="btn" href="demo/goodstore-report.html">Open report ↗</a></div>
+          <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><span class="score good">100/100 · أ</span><a class="btn" href="demo/goodstore-report.html">Open report ↗</a><a class="btn" href="demo/goodstore-report.pdf">PDF ↓</a></div>
         </div>
       </div>
       <p class="muted" style="font-size:13px;margin-top:14px">Demo fixture reports: <code style="font-family:var(--mono)">badstore</code> receipt <code style="font-family:var(--mono)">sha256:d21b2675d75a8eeb…</code> · <code style="font-family:var(--mono)">goodstore</code> receipt <code style="font-family:var(--mono)">sha256:9e84c762312748e1…</code></p>
+      <p class="muted" style="font-size:13px;margin-top:8px">Want to see the hosted audit's sample? <a href="https://steadywrk.app/store-guard/sample">Demo Perfume Boutique</a> (fictional storefront, 20/100) is labelled as a demo on steadywrk.app.</p>
     </div>
   </section>
 
@@ -219,7 +247,8 @@
         <div>
           <p class="kicker">Done for you</p>
           <h2>Want a store audit without running Python?</h2>
-          <p class="muted">SteadyWrk runs a free storefront check and a paid Store Guard audit on your Salla/Zid store. The engine on this page stays open source under MIT and can be self-hosted; the hosted audit is optional.</p>
+          <p class="muted">SteadyWrk runs a free storefront check (no email needed) and a <strong>$149 one-time</strong> Store Guard Audit on your Salla/Zid store. Ordered by message today — online card checkout is currently closed, so nothing is charged on the site. The engine on this page stays open source under MIT and can be self-hosted; the hosted audit is optional.</p>
+          <p class="muted" style="margin-top:8px"><a href="paid-audit/">Read the paid-audit one-pager (English + العربية)</a> · <a href="paid-audit/store-guard-audit-one-pager.pdf">PDF ↓</a></p>
         </div>
         <div class="cta">
           <a class="btn primary" href="https://steadywrk.app/store-guard">Get a store audit ↗</a>
@@ -286,7 +315,7 @@ python -m storeguard audit https://store.example.com \
         <li><strong>خصوصية:</strong> الأداة تعمل محلياً، بلا تتبّع أو إرسال بيانات إلى أي خدمة خارجية؛ والوضع المباشر يحترم robots.txt ويبطئ الطلبات ويرفض الأهداف غير العامة.</li>
         <li><strong>حدود معروفة:</strong> الأداء مؤشر ثابت لوزن الصفحة وليس قياس Core Web Vitals؛ والنتيجة تدقيق إرشادي وليست استشارة قانونية أو مالية.</li>
       </ul>
-      <p style="margin-top:14px"><a href="https://steadywrk.app/ar/store-guard">احصل على تدقيق متجرك ↗</a> · <a href="https://github.com/Yousofalali/store-guard">المستودع على GitHub</a> · <a href="https://github.com/Yousofalali/store-guard/releases/tag/v0.3.0">إصدار v0.3.0</a> · للتواصل: <a href="mailto:v@steadywrk.org">v@steadywrk.org</a></p>
+      <p style="margin-top:14px"><a href="https://steadywrk.app/ar/store-guard">احصل على تدقيق متجرك ↗</a> · <a href="paid-audit/">ورقة تعريف التدقيق المدفوع (عربي + English)</a> · <a href="https://github.com/Yousofalali/store-guard">المستودع على GitHub</a> · <a href="https://github.com/Yousofalali/store-guard/releases/tag/v0.3.0">إصدار v0.3.0</a> · للتواصل: <a href="mailto:v@steadywrk.org">v@steadywrk.org</a></p>
     </div>
   </section>
 
@@ -300,6 +329,9 @@ python -m storeguard audit https://store.example.com \
         <li class="warn"><strong>Platform detection is marker-based.</strong> A white-labelled storefront that hides Salla/Zid markers is treated as self-hosted.</li>
         <li class="warn"><strong>Arabic quality is a character-ratio heuristic.</strong> It flags predominantly non-Arabic pages; it does not judge copy.</li>
         <li class="warn"><strong>Bot rosters drift.</strong> Answer-engine tiers reflect the crawler landscape at release and live in <code>robots.py</code>/<code>rubric.py</code> for easy updates.</li>
+        <li class="warn"><strong>No guaranteed outcome.</strong> No promised ranking, traffic, AI citation or sales. Better structured data can help machines read a store; it does not buy a position in an answer.</li>
+        <li class="warn"><strong>Not an ACP/UCP audit.</strong> The paid audit does not grade ACP, UCP, Web Bot Auth or x402. Its agent-readiness check reads price, currency, availability, contact and payment signals on your pages. Schema alone does not make a store agent-buyable.</li>
+        <li class="warn"><strong>You apply the fixes.</strong> The report delivers findings, templates and a receipt; we do not edit your store. A before/after re-audit is not part of the $149 offer today.</li>
       </ul>
       <p class="muted" style="font-size:13.5px;margin-top:18px">Scores are an audit heuristic, not legal, compliance or financial advice. Store Guard is an independent tool and is not affiliated with, sponsored by or endorsed by Salla or Zid.</p>
     </div>
@@ -314,6 +346,8 @@ python -m storeguard audit https://store.example.com \
     </div>
     <div class="foot-links">
       <a href="https://steadywrk.app/store-guard">Get a store audit</a>
+      <a href="paid-audit/">Paid audit one-pager</a>
+      <a href="demo/badstore-report.pdf">Demo PDF</a>
       <a href="https://github.com/Yousofalali/store-guard">GitHub</a>
       <a href="https://github.com/Yousofalali/store-guard/releases/tag/v0.3.0">Release v0.3.0</a>
       <a href="demo/badstore-report.html">Demo report</a>

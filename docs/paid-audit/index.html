@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Store Guard Audit — what you get, what it costs, what it does not claim (EN / AR)</title>
+<meta name="description" content="Store Guard Audit for Salla/Zid-first Arabic stores: a $149 one-time storefront readiness audit — Arabic RTL report, prioritized JSON-LD/meta fixes, exportable JSON with a sha256 receipt. What it includes, honest limits, and how to order. English and Arabic one-pager.">
+<meta name="theme-color" content="#07110d">
+<link rel="canonical" href="https://yousofalali.github.io/store-guard/paid-audit/">
+<meta property="og:title" content="Store Guard Audit — one-page buyer brief (EN / AR)">
+<meta property="og:description" content="$149 one-time storefront readiness audit: Arabic RTL report, prioritized fixes, JSON with sha256 receipt. Honest limits and how to order.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yousofalali.github.io/store-guard/paid-audit/">
+<meta property="og:site_name" content="Store Guard">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Store Guard Audit — one-page buyer brief (EN / AR)">
+<meta name="twitter:description" content="$149 one-time storefront readiness audit: Arabic RTL report, prioritized fixes, JSON with sha256 receipt. Honest limits and how to order.">
+<style>
+  :root{--ink:#10241c;--muted:#4d6559;--line:#cfdcd5;--bg:#f6f9f7;--card:#ffffff;--accent:#0f7a4d;--accent2:#0b3d2a;--warn:#8a5a00;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;--sans:"Segoe UI",Tahoma,Arial,"Noto Sans Arabic",sans-serif}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-font-smoothing:antialiased}
+  .sheet{max-width:880px;margin:0 auto;background:var(--card);padding:34px 40px 28px;box-shadow:0 1px 0 var(--line)}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;border-bottom:3px solid var(--accent);padding-bottom:14px;margin-bottom:18px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:.01em}
+  .mark{width:30px;height:30px;border-radius:7px;background:linear-gradient(135deg,#22e08a,#0ea5e9);display:grid;place-items:center;color:#04140d;font-weight:900;font-size:15px}
+  .docmeta{font-size:12px;color:var(--muted);text-align:right;line-height:1.45}
+  .langnav{font-size:13px;margin:0 0 14px}
+  h1{font-size:clamp(1.55rem,3.4vw,2.15rem);line-height:1.12;letter-spacing:-.015em;margin:6px 0 6px}
+  .lede{font-size:15.5px;color:#2c463a;margin:0 0 16px;max-width:720px}
+  h2{font-size:15px;letter-spacing:.02em;margin:20px 0 8px;color:var(--accent2);text-transform:uppercase}
+  h2 .n{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:5px;background:var(--accent2);color:#fff;font-size:11px;margin-inline-end:8px;vertical-align:2px}
+  p{margin:6px 0}
+  .glance{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 4px}
+  .g{border:1px solid var(--line);border-radius:9px;padding:11px 13px;background:#fbfdfc}
+  .g b{display:block;font-size:17px;color:var(--accent);font-family:var(--mono);letter-spacing:-.02em}
+  .g span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+  ul{margin:6px 0;padding-inline-start:20px}
+  li{margin:4px 0}
+  li.x::marker{content:"✕  ";color:#b43535;font-weight:700}
+  li.k::marker{content:"✓  ";color:var(--accent);font-weight:700}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .box{border:1px solid var(--line);border-radius:10px;padding:12px 15px;background:#fbfdfc}
+  .box h3{font-size:13px;margin:0 0 4px;letter-spacing:.02em;text-transform:uppercase;color:var(--accent2)}
+  .box li{font-size:13px}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 2px}
+  th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#eef5f1;font-size:12px;letter-spacing:.02em;text-transform:uppercase;color:var(--accent2)}
+  td:first-child{font-weight:600;width:23%}
+  .note{font-size:12px;color:var(--muted);margin-top:6px}
+  .order{border:1px solid var(--accent);border-radius:10px;padding:12px 16px;background:linear-gradient(135deg,rgba(15,122,77,.07),#fff);margin-top:8px}
+  .order ol{margin:4px 0 0;padding-inline-start:20px}
+  .order li{font-size:13.5px;margin:4px 0}
+  .cta{display:inline-block;margin:8px 8px 0 0;padding:8px 13px;border-radius:7px;background:var(--accent);color:#fff;font-weight:650;font-size:13.5px}
+  .cta.ghost{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  .cta:hover{text-decoration:none;opacity:.92}
+  .fine{font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);margin-top:18px;padding-top:10px}
+  .ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,"Noto Sans Arabic",sans-serif}
+  .ar h2 .n{margin-inline-start:8px;margin-inline-end:0}
+  .ar th,.ar td{text-align:right}
+  .ar td:first-child{width:23%}
+  .ar ul{padding-inline-start:20px}
+  .pagebreak{page-break-before:always;border-top:1px solid var(--line);margin-top:22px;padding-top:6px}
+  .ar .top{flex-direction:row-reverse}
+  .ar .docmeta{text-align:left}
+  @media (max-width:680px){.sheet{padding:20px 18px}.glance{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.top{gap:8px}.docmeta{text-align:left}.ar .docmeta{text-align:right}}
+  @media print{
+    @page{size:A4;margin:11mm 12mm}
+    body{background:#fff;font-size:10.6pt;line-height:1.45}
+    .sheet{max-width:none;margin:0;padding:0;box-shadow:none}
+    .langnav{display:none}
+    h1{font-size:21pt}
+    .lede{font-size:10.8pt}
+    .pagebreak{page-break-before:always;border-top:0;margin-top:0;padding-top:0}
+    a{color:var(--ink);text-decoration:none}
+    .cta{display:none}
+    .glance{grid-template-columns:repeat(3,1fr)}
+    .cols{grid-template-columns:1fr 1fr}
+    h2{margin:12px 0 5px}
+    .box,.g,table,.order{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+
+  <!-- ===================== ENGLISH ===================== -->
+  <div class="top">
+    <div class="brand"><span class="mark">SG</span> Store Guard · درع المتجر</div>
+    <div class="docmeta">Buyer one-pager · v1.0 · 27 Dec 2026<br>Store Guard Audit · English / العربية</div>
+  </div>
+  <p class="langnav"><a href="#ar">اقرأ بالعربية ↓</a> · <a href="store-guard-audit-one-pager.pdf">Download this one-pager (PDF)</a></p>
+
+  <h1>Store Guard Audit — what you get, what it costs, what it does not claim</h1>
+  <p class="lede">A one-time readiness audit of your Salla/Zid-first Arabic storefront, done for you by SteadyWrk. We read the public pages AI shopping assistants read, grade how ready they are, and hand you an Arabic report with prioritized fixes and a receipt anyone can verify.</p>
+
+  <div class="glance">
+    <div class="g"><b>$149</b><span>one-time, per store — the price shown on steadywrk.app/store-guard (EN/AR) and /pricing on 27 Dec 2026</span></div>
+    <div class="g"><b>Arabic RTL</b><span>report, fix plan and evidence, plus exportable JSON and a sha256 receipt</span></div>
+    <div class="g"><b>No admin access</b><span>public pages only — you don't hand over your Salla/Zid account</span></div>
+  </div>
+
+  <h2><span class="n">1</span>What you get</h2>
+  <div class="cols">
+    <div class="box">
+      <h3>In the report</h3>
+      <ul>
+        <li class="k"><strong>Storefront scan, field by field</strong> — Product JSON-LD (name, image, SKU, brand) and Offer (price, availability) on the product pages the audit reads.</li>
+        <li class="k"><strong>0–100 readiness grade</strong> across weighted categories: product schema, agent purchase readiness, store identity, answer-engine access, Arabic content, trust pages, metadata and page-weight hygiene.</li>
+        <li class="k"><strong>Arabic RTL report</strong> with an evidence line for every scored factor and a fix plan ordered by impact.</li>
+        <li class="k"><strong>Suggested corrections</strong> with paste-ready JSON-LD, meta and robots.txt snippets/templates where the engine has them.</li>
+        <li class="k"><strong>Exportable JSON + sha256 receipt</strong> — recompute the score and evidence yourself; one edited byte breaks verification.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>What it is not</h3>
+      <ul>
+        <li class="x"><strong>Not a guarantee.</strong> No promised ranking, traffic, AI citation or sales. Better structured data can help machines read a store; it does not buy you a position in an answer.</li>
+        <li class="x"><strong>Not Salla or Zid.</strong> An independent SteadyWrk tool; not affiliated with, sponsored by or endorsed by either platform.</li>
+        <li class="x"><strong>Not a full crawl or lab test.</strong> Bounded public-page scan (sitemap-first + homepage links). Performance is a static page-weight heuristic, not Core Web Vitals. Arabic quality is a character-ratio heuristic, not a copy review.</li>
+        <li class="x"><strong>Not an ACP/UCP audit.</strong> The paid audit does not grade ACP, UCP, Web Bot Auth or x402. Its agent-readiness check reads price, currency, availability, contact and payment signals on your pages.</li>
+        <li class="x"><strong>Not done for you in your store.</strong> We deliver the report and templates; you or your developer apply the changes. A before/after re-audit is not part of today's $149 offer.</li>
+        <li class="x"><strong>Not legal, compliance or financial advice.</strong></li>
+      </ul>
+    </div>
+  </div>
+
+  <h2><span class="n">2</span>Free check vs paid audit</h2>
+  <table>
+    <thead><tr><th></th><th>Free storefront check</th><th>Paid Store Guard Audit — $149</th></tr></thead>
+    <tbody>
+      <tr><td>Price</td><td>Free, no email needed</td><td>$149, one-time per store</td></tr>
+      <tr><td>What it does</td><td>Public discovery snapshot: the store's free readiness probe.</td><td>Field-by-field read of Product JSON-LD and Offer, answer-engine access, store identity and related page hygiene; full report.</td></tr>
+      <tr><td>What you get</td><td>An at-a-glance score and biggest gaps.</td><td>Arabic RTL report + prioritized paste-ready fixes + exportable JSON + sha256 receipt.</td></tr>
+      <tr><td>Start here</td><td><a href="https://steadywrk.app/store-guard">steadywrk.app/store-guard</a> — paste your store URL.</td><td>Tell us your store: contact form, WhatsApp or email (below).</td></tr>
+    </tbody>
+  </table>
+  <p class="note">The free check's snapshot is not an attested grade and does not prove completed agent checkout. Schema alone does not make a store agent-buyable.</p>
+
+  <h2><span class="n">3</span>How to order today</h2>
+  <div class="order">
+    <ol>
+      <li>Send your store URL and store name through the <a href="https://steadywrk.app/contact?subject=Store+readiness+audit">contact form</a> (subject: “Store readiness audit”), <a href="https://steadywrk.app/go/whatsapp?src=store-guard-onepager">WhatsApp</a>, or <a href="mailto:hello@steadywrk.app?subject=Store%20readiness%20audit">hello@steadywrk.app</a>.</li>
+      <li>We confirm scope, timing and payment method with you by message before anything starts. <strong>Card checkout on the website is currently closed, so nothing is charged online</strong> — the “Ask about it” button on the offer page opens the same contact form.</li>
+      <li>We run the audit against your public pages and deliver the report, JSON and receipt.</li>
+      <li>You (or your developer) apply the fixes. Re-run the free check yourself any time; the paid before/after re-audit is an owner decision not included today.</li>
+    </ol>
+  </div>
+
+  <h2><span class="n">4</span>Look before you buy</h2>
+  <ul>
+    <li><strong>Live sample report:</strong> <a href="https://steadywrk.app/store-guard/sample">steadywrk.app/store-guard/sample</a> — Demo Perfume Boutique, a <em>fictional</em> storefront, 20/100. Clearly labelled as a demo, not a real client.</li>
+    <li><strong>Engine demo fixtures (open source, MIT):</strong> <a href="https://yousofalali.github.io/store-guard/demo/badstore-report.html">badstore 15/100 · د</a> and <a href="https://yousofalali.github.io/store-guard/demo/goodstore-report.html">goodstore 100/100 · أ</a> — bundled fixture stores, <em>not real clients</em>. PDFs: <a href="https://yousofalali.github.io/store-guard/demo/badstore-report.pdf">badstore PDF</a> · <a href="https://yousofalali.github.io/store-guard/demo/goodstore-report.pdf">goodstore PDF</a>.</li>
+    <li><strong>Engine &amp; tests:</strong> <a href="https://github.com/Yousofalali/store-guard">github.com/Yousofalali/store-guard</a> — MIT, v0.3.0, 68/68 own tests passing at release. The hosted audit is optional; the engine can be self-hosted.</li>
+  </ul>
+
+  <h2><span class="n">5</span>Contact</h2>
+  <p>SteadyWrk · Aqaba, Jordan · <a href="mailto:hello@steadywrk.app">hello@steadywrk.app</a> · <a href="https://steadywrk.app/contact?subject=Store+readiness+audit">contact form</a> · <a href="https://steadywrk.app/go/whatsapp?src=store-guard-onepager">WhatsApp</a> · <a href="https://steadywrk.app/store-guard">offer page (EN)</a> · <a href="https://steadywrk.app/ar/store-guard">صفحة العرض (AR)</a></p>
+
+  <div class="fine">Store Guard is an independent tool and is not affiliated with, sponsored by, or endorsed by Salla or Zid. Salla and Zid are trademarks of their respective owners. Scores are an audit heuristic, not legal, compliance or financial advice. Price, scope and limits on this sheet match the live offer at steadywrk.app/store-guard, steadywrk.app/ar/store-guard and steadywrk.app/pricing as checked on 27 Dec 2026 (build 112aef7); if the live page changes, the live page wins. Engine: MIT, v0.3.0. Source of this sheet: store-guard repo, docs/paid-audit.</div>
+
+  <!-- ===================== ARABIC ===================== -->
+  <div class="ar pagebreak" id="ar" lang="ar" dir="rtl">
+    <div class="top">
+      <div class="brand"><span class="mark">SG</span> درع المتجر · Store Guard</div>
+      <div class="docmeta">ورقة تعريف للمشتري · الإصدار 1.0 · 27 كانون الأول 2026<br>تدقيق درع المتجر · العربية / English</div>
+    </div>
+
+    <h1>تدقيق درع المتجر — ماذا تحصل، كم يكلّف، وماذا لا ندّعي</h1>
+    <p class="lede">تدقيق جاهزية لمرة واحدة لمتجرك العربي على سلة/زد، ينفّذه فريق SteadyWrk عنك. نقرأ الصفحات العامة التي تقرأها مساعدات التسوّق الذكية، ونمنحها درجة جاهزية، ونسلّمك تقريراً عربياً بإصلاحات مرتّبة حسب الأولوية مع إيصال يمكن لأي طرف التحقق منه.</p>
+
+    <div class="glance">
+      <div class="g"><b>149$</b><span>دفعة واحدة لكل متجر — السعر المعروض على steadywrk.app/store-guard (عربي/إنجليزي) وصفحة الأسعار بتاريخ 27 كانون الأول 2026</span></div>
+      <div class="g"><b>تقرير عربي RTL</b><span>مع خطة إصلاح وأدلة لكل عامل مُقيَّم، وملف JSON قابل للتصدير وإيصال sha256</span></div>
+      <div class="g"><b>بدون صلاحية على لوحة المتجر</b><span>صفحات عامة فقط — لا نطلب حسابك في سلة أو زد</span></div>
+    </div>
+
+    <h2><span class="n">1</span>ماذا تحصل</h2>
+    <div class="cols">
+      <div class="box">
+        <h3>داخل التقرير</h3>
+        <ul>
+          <li class="k"><strong>فحص واجهة المتجر حقلاً بحقل</strong> — بيانات Product JSON-LD (الاسم، الصورة، رمز SKU، العلامة التجارية) وOffer (السعر، التوفّر) في صفحات المنتجات التي يقرأها التدقيق.</li>
+          <li class="k"><strong>درجة جاهزية من 100</strong> عبر فئات موزونة: بيانات المنتج المنظّمة، جاهزية الشراء عبر الوكلاء، هوية المتجر، وصول محرّكات الإجابات، المحتوى العربي، صفحات الثقة، وسوم الميتا، ووزن الصفحة.</li>
+          <li class="k"><strong>تقرير عربي من اليمين لليسار</strong> مع سطر دليل لكل عامل مُقيَّم وخطة إصلاح مرتّبة حسب الأثر.</li>
+          <li class="k"><strong>مقترحات تصحيح</strong> مع مقتطفات/قوالب JSON-LD ووسوم ميتا وrobots.txt جاهزة للّصق حين تتوفّر في المحرّك.</li>
+          <li class="k"><strong>ملف JSON + إيصال sha256</strong> — أعد حساب الدرجة والأدلة بنفسك؛ أي تعديل بحرف واحد يُفشل التحقق.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>ما ليس هذا التدقيق</h3>
+        <ul>
+          <li class="x"><strong>ليس ضماناً.</strong> لا نَعِد بترتيب أو زيارات أو استشهاد من الذكاء الاصطناعي أو مبيعات. البيانات المنظّمة الأفضل قد تساعد الآلات على قراءة المتجر، لكنها لا تشتري لك موقعاً في الإجابة.</li>
+          <li class="x"><strong>لسنا سلة أو زد.</strong> أداة مستقلة من SteadyWrk، وغير تابعة لأي من المنصّتين ولا مرخّصة أو مدعومة منهما.</li>
+          <li class="x"><strong>ليس زحفاً شاملاً ولا اختباراً مخبرياً.</strong> فحص محدود للصفحات العامة (خريطة الموقع أولاً ثم روابط الصفحة الرئيسية). الأداء مؤشر ثابت لوزن الصفحة وليس Core Web Vitals. جودة العربية مؤشر لنسبة الأحرف وليست مراجعة نصوص.</li>
+          <li class="x"><strong>ليس تدقيق ACP/UCP.</strong> التدقيق المدفوع لا يقيّم ACP أو UCP أو Web Bot Auth أو x402. فحص جاهزية الوكلاء يعتمد على إشارات السعر والعملة والتوفّر والتواصل والدفع في صفحاتك.</li>
+          <li class="x"><strong>لا نعدّل متجرك.</strong> نسلّم التقرير والقوالب، وأنت أو مطوّرك تطبّق التعديلات. إعادة التدقيق «قبل/بعد» ليست جزءاً من عرض 149$ الحالي.</li>
+          <li class="x"><strong>ليس استشارة قانونية أو امتثال أو مالية.</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <h2><span class="n">2</span>الفحص المجاني مقابل التدقيق المدفوع</h2>
+    <table>
+      <thead><tr><th></th><th>الفحص المجاني للمتجر</th><th>تدقيق درع المتجر المدفوع — 149$</th></tr></thead>
+      <tbody>
+        <tr><td>السعر</td><td>مجاني، بدون بريد إلكتروني</td><td>149$، دفعة واحدة لكل متجر</td></tr>
+        <tr><td>ماذا يفعل</td><td>لقطة اكتشاف عامة: فحص الجاهزية المجاني للمتجر.</td><td>قراءة حقلاً بحقل لـ Product JSON-LD وOffer، ووصول محرّكات الإجابات، وهوية المتجر، والأساسيات المرتبطة بالصفحة؛ تقرير كامل.</td></tr>
+        <tr><td>ماذا تحصل</td><td>درجة سريعة وأكبر الفجوات.</td><td>تقرير عربي RTL + إصلاحات مرتّبة جاهزة للّصق + JSON قابل للتصدير + إيصال sha256.</td></tr>
+        <tr><td>ابدأ من هنا</td><td><a href="https://steadywrk.app/ar/store-guard">steadywrk.app/ar/store-guard</a> — الصق رابط متجرك.</td><td>أخبرنا بمتجرك: نموذج التواصل أو واتساب أو البريد (أدناه).</td></tr>
+      </tbody>
+    </table>
+    <p class="note">لقطة الفحص المجاني ليست درجة موثّقة ولا تثبت إتمام شراء عبر الوكلاء. البيانات المنظّمة وحدها لا تجعل المتجر قابلاً للشراء عبر الوكلاء.</p>
+
+    <h2><span class="n">3</span>كيف تطلب اليوم</h2>
+    <div class="order">
+      <ol>
+        <li>أرسل رابط متجرك واسمه عبر <a href="https://steadywrk.app/ar/contact?subject=%D9%85%D8%B3%D8%A7%D8%B1+%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A+Store+Guard">نموذج التواصل</a>، أو <a href="https://steadywrk.app/go/whatsapp?src=store-guard-onepager-ar&amp;lang=ar">واتساب</a>، أو <a href="mailto:hello@steadywrk.app?subject=Store%20readiness%20audit">hello@steadywrk.app</a>.</li>
+        <li>نؤكّد معك النطاق والتوقيت وطريقة الدفع برسالة قبل بدء أي شيء. <strong>الدفع بالبطاقة على الموقع مغلق حالياً، ولا يُخصم أي مبلغ عبر الإنترنت</strong> — زر «اسأل عنه» في صفحة العرض يفتح نموذج التواصل نفسه.</li>
+        <li>نجري التدقيق على صفحاتك العامة ونسلّم التقرير وملف JSON والإيصال.</li>
+        <li>تطبّق أنت (أو مطوّرك) الإصلاحات. يمكنك إعادة الفحص المجاني بنفسك في أي وقت؛ أما إعادة التدقيق المدفوعة «قبل/بعد» فهي قرار للمالك وليست ضمن العرض الحالي.</li>
+      </ol>
+    </div>
+
+    <h2><span class="n">4</span>شاهد قبل أن تدفع</h2>
+    <ul>
+      <li><strong>تقرير عيّنة مباشر:</strong> <a href="https://steadywrk.app/store-guard/sample">steadywrk.app/store-guard/sample</a> — «متجر عطور تجريبي»، متجر <em>خيالي</em>، 20/100. موسوم بوضوح كعيّنة وليس متجر عميل حقيقي.</li>
+      <li><strong>عيّنات المحرّك (مفتوح المصدر، MIT):</strong> <a href="https://yousofalali.github.io/store-guard/demo/badstore-report.html">badstore 15/100 · د</a> و<a href="https://yousofalali.github.io/store-guard/demo/goodstore-report.html">goodstore 100/100 · أ</a> — متجران تجريبيان من ملفات الاختبار، <em>وليسا عميلين حقيقيين</em>. PDF: <a href="https://yousofalali.github.io/store-guard/demo/badstore-report.pdf">badstore PDF</a> · <a href="https://yousofalali.github.io/store-guard/demo/goodstore-report.pdf">goodstore PDF</a>.</li>
+      <li><strong>المحرّك والاختبارات:</strong> <a href="https://github.com/Yousofalali/store-guard">github.com/Yousofalali/store-guard</a> — رخصة MIT، الإصدار v0.3.0، 68/68 اختباراً ناجحاً عند الإصدار. التدقيق المُدار اختياري، ويمكنك استضافة المحرّك بنفسك.</li>
+    </ul>
+
+    <h2><span class="n">5</span>التواصل</h2>
+    <p>SteadyWrk · العقبة، الأردن · <a href="mailto:hello@steadywrk.app">hello@steadywrk.app</a> · <a href="https://steadywrk.app/ar/contact?subject=%D9%85%D8%B3%D8%A7%D8%B1+%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A+Store+Guard">نموذج التواصل</a> · <a href="https://steadywrk.app/go/whatsapp?src=store-guard-onepager-ar&amp;lang=ar">واتساب</a> · <a href="https://steadywrk.app/store-guard">صفحة العرض (EN)</a> · <a href="https://steadywrk.app/ar/store-guard">صفحة العرض (AR)</a></p>
+
+    <div class="fine">درع المتجر أداة مستقلة وغير تابعة لسلة أو زد ولا مرخّصة أو مدعومة منهما. سلة وزد علامتان تجاريتان لمالكيهما. الدرجات تدقيق إرشادي وليست استشارة قانونية أو امتثال أو مالية. السعر والنطاق والحدود في هذه الورقة تطابق العرض المباشر على steadywrk.app/store-guard و/ar/store-guard و/pricing بتاريخ 27 كانون الأول 2026 (البناء 112aef7)؛ وإذا تغيّرت الصفحة المباشرة فالعبرة بما هو منشور هناك. المحرّك: MIT، v0.3.0. مصدر الورقة: docs/paid-audit في مستودع store-guard.</div>
+  </div>
+</div>
+</body>
+</html>

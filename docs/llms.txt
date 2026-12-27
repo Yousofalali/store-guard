@@ -7,8 +7,9 @@ Store Guard is aimed at Salla/Zid-first Arabic e-commerce. The audit checks whet
 ## Pages
 
 - [Project page](https://yousofalali.github.io/store-guard/): what it checks, a quick start, the receipt and its limits.
-- [Demo report — badstore (15/100)](https://yousofalali.github.io/store-guard/demo/badstore-report.html) — Arabic RTL report generated from the offline fixture.
-- [Demo report — goodstore (100/100)](https://yousofalali.github.io/store-guard/demo/goodstore-report.html) — Arabic RTL report generated from the reference fixture.
+- [Demo report — badstore (15/100)](https://yousofalali.github.io/store-guard/demo/badstore-report.html) ([PDF](https://yousofalali.github.io/store-guard/demo/badstore-report.pdf)) — Arabic RTL report generated from the offline badstore fixture. DEMO FIXTURE, not a real client store.
+- [Demo report — goodstore (100/100)](https://yousofalali.github.io/store-guard/demo/goodstore-report.html) ([PDF](https://yousofalali.github.io/store-guard/demo/goodstore-report.pdf)) — Arabic RTL report generated from the reference fixture. DEMO FIXTURE, not a real client store.
+- [Paid-audit one-pager, English + Arabic](https://yousofalali.github.io/store-guard/paid-audit/) ([PDF](https://yousofalali.github.io/store-guard/paid-audit/store-guard-audit-one-pager.pdf)) — what the $149 one-time Store Guard Audit includes, honest limits, free check vs paid audit, and how to order.
 - [Repository](https://github.com/Yousofalali/store-guard) · [Release v0.3.0](https://github.com/Yousofalali/store-guard/releases/tag/v0.3.0) (6 assets, published 2026-12-27T05:12:56Z) · [LICENSE (MIT)](https://github.com/Yousofalali/store-guard/blob/main/LICENSE).
 
 ## Quick start (from the README)
@@ -32,7 +33,8 @@ python -m storeguard verify report.json --html report.html
 
 ## Related SteadyWrk surfaces
 
-- [Get a store audit (hosted)](https://steadywrk.app/store-guard) — SteadyWrk's free storefront check and paid Store Guard audit; optional, while the engine stays open source (MIT) and self-hostable. Arabic: <https://steadywrk.app/ar/store-guard>.
+- [Get a store audit (hosted)](https://steadywrk.app/store-guard) — SteadyWrk's free storefront check and **$149 one-time** Store Guard Audit; optional, while the engine stays open source (MIT) and self-hostable. Arabic: <https://steadywrk.app/ar/store-guard>. Price as published 2026-12-27; the live page wins if it changes. Online card checkout is currently closed: order via the contact form / WhatsApp / hello@steadywrk.app (the "Ask about it" button opens the contact form).
+- [Hosted sample report](https://steadywrk.app/store-guard/sample) — Demo Perfume Boutique, a fictional storefront (20/100), labelled as a demo, not a real client.
 - [SteadyWrk](https://steadywrk.app/) — field visits, shop-page repairs and consented Jordanian Arabic speech.
 - [SteadyWrk Fusion overview](https://yousofalali.github.io/steadywrk-fusion/) — the estate on one page.
 - [Jordan AI Noise](https://yousofalali.github.io/jordan-ai-noise/) · [Jordan at Night](https://yousofalali.github.io/jordan-at-night/).
