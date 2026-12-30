@@ -36,7 +36,6 @@ python -m storeguard verify report.json --html report.html
 - [Get a store audit (hosted)](https://steadywrk.app/store-guard) — SteadyWrk's free storefront check and **$149 one-time** Store Guard Audit; optional, while the engine stays open source (MIT) and self-hostable. Arabic: <https://steadywrk.app/ar/store-guard>. Price as published 2026-12-27; the live page wins if it changes. Online card checkout is currently closed: order via the contact form / WhatsApp / hello@steadywrk.app (the "Ask about it" button opens the contact form).
 - [Hosted sample report](https://steadywrk.app/store-guard/sample) — Demo Perfume Boutique, a fictional storefront (20/100), labelled as a demo, not a real client.
 - [SteadyWrk](https://steadywrk.app/) — field visits, shop-page repairs and consented Jordanian Arabic speech.
-- [SteadyWrk Fusion overview](https://yousofalali.github.io/steadywrk-fusion/) — the estate on one page.
 - [Jordan AI Noise](https://yousofalali.github.io/jordan-ai-noise/) · [Jordan at Night](https://yousofalali.github.io/jordan-at-night/).
 
 ## Contact
